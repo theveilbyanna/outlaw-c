@@ -53,7 +53,7 @@ h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
   <section class="need">
     <h2>Have these ready</h2>
     <ul class="chk">
-      <li>Your <b>license code</b> from your purchase email. It looks like <code>MM-XXXX-XXXX-XXXX-XXXX</code>.</li>
+      <li>Your <b>license code</b>. It shows on your welcome page right after you pay, and looks like <code>MM-XXXX-XXXX-XXXX-XXXX</code>.</li>
       <li>A free <a href="https://github.com/signup" target="_blank" rel="noopener">GitHub account</a>. Your copy of the app lives there.</li>
       <li>A free <a href="https://vercel.com/signup" target="_blank" rel="noopener">Vercel account</a>. Sign up with your GitHub account, it's one tap.</li>
       <li>A free <a href="https://printify.com" target="_blank" rel="noopener">Printify account</a> with a Pop-Up Store (Printify → Sales channels → Pop-Up Store).</li>
@@ -79,7 +79,7 @@ h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
   <section class="step">
     <span class="n">3</span><h2>Tap Deploy</h2>
     <p>This makes your own private copy on your Vercel account.</p>
-    <a class="deploy" id="deploy" href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftheveilbyanna%2Fmerch-machine&amp;project-name=merch-machine&amp;repository-name=merch-machine&amp;env=ADMIN_KEY%2CPRINTIFY_TOKEN%2CLICENSE_CODE%2CBRAND_NAME&amp;envDescription=Your%20admin%20key%20%28make%20up%20a%20password%2C%208%2B%20characters%29%2C%20your%20Printify%20token%2C%20the%20license%20code%20from%20your%20purchase%20email%2C%20and%20your%20brand%20name.&amp;envLink=https%3A%2F%2Foutlaw-c.vercel.app%2Fmerch-machine-setup.html&amp;stores=%5B%7B%22type%22%3A%22blob%22%2C%22access%22%3A%22public%22%7D%5D" target="_blank" rel="noopener">▲ Deploy my Merch Machine</a>
+    <a class="deploy" id="deploy" href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftheveilbyanna%2Fmerch-machine&amp;project-name=merch-machine&amp;repository-name=merch-machine&amp;env=ADMIN_KEY%2CPRINTIFY_TOKEN%2CLICENSE_CODE%2CBRAND_NAME&amp;envDescription=Your%20admin%20key%20%28make%20up%20a%20password%2C%208%2B%20characters%29%2C%20your%20Printify%20token%2C%20the%20license%20code%20from%20your%20welcome%20page%2C%20and%20your%20brand%20name.&amp;envLink=https%3A%2F%2Foutlaw-c.vercel.app%2Fmerch-machine-setup.html&amp;stores=%5B%7B%22type%22%3A%22blob%22%2C%22access%22%3A%22public%22%7D%5D" target="_blank" rel="noopener">▲ Deploy my Merch Machine</a>
     <ol>
       <li>Sign in to Vercel with GitHub if it asks.</li>
       <li>Leave the repository name as it is and tap <b>Create</b>.</li>
@@ -88,7 +88,7 @@ h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
         <div class="box">
           <div><span class="key">ADMIN_KEY</span><br>The password you made up in step 2.</div>
           <div><span class="key">PRINTIFY_TOKEN</span><br>The token from step 1.</div>
-          <div><span class="key">LICENSE_CODE</span><br>The code from your purchase email.</div>
+          <div><span class="key">LICENSE_CODE</span><br>The code from your welcome page.</div>
           <div><span class="key">BRAND_NAME</span><br>Your shop or brand name. It goes into every listing, like "Designed by Dog Mom Club".</div>
         </div>
       </li>
@@ -121,7 +121,7 @@ h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
 
   <details>
     <summary>It says "This copy isn't activated"</summary>
-    <p>Your license code is missing or has a typo. In Vercel open your project → Settings → Environment Variables, fix LICENSE_CODE, then go to Deployments, tap the three dots on the newest one and pick Redeploy.</p>
+    <p>Your license code is missing or has a typo. (Lost it? Reply to your Stripe receipt email and I'll send it again.) In Vercel open your project → Settings → Environment Variables, fix LICENSE_CODE, then go to Deployments, tap the three dots on the newest one and pick Redeploy.</p>
   </details>
   <details>
     <summary>Change a setting (new token, new admin key, new brand name)</summary>
@@ -152,7 +152,7 @@ h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
     <p>Your license is for you and your own stores. Please don't share your code or your copy. Want one for a friend? Send them to the shop so they get their own code and setup.</p>
   </details>
 
-  <p class="foot">Stuck? Reply to the email your license code came in and I'll help you get it running.<br>Merch Machine · made by Anna</p>
+  <p class="foot">Stuck? Reply to your Stripe receipt email and I'll help you get it running.<br>Merch Machine · made by Anna</p>
 </main>
 </body>
 </html>
