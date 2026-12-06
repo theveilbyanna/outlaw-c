@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Set up your Merch Machine · step by step</title>
+<meta name="description" content="Step-by-step setup for Merch Machine: put your designs on T-shirts, hoodies, mugs, stickers and totes in your own Printify store, with AI listings, profit pricing and pay links. About 15 minutes, all from your phone.">
+<meta name="theme-color" content="#141016">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141016;--panel:#1e1820;--line:#3d3240;--bone:#efe5d8;--dim:#ab9ca8;--rose:#ff5c8a;--brass:#e3b55a;--ok:#73d6a0;--display:'Bungee','Arial Black',Impact,sans-serif;--body:'Barlow',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--bone);font:17px/1.55 var(--body);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.wrap{max-width:680px;margin:0 auto;padding:22px 16px 70px}
+h1{font:400 clamp(1.7rem,7vw,2.4rem)/1.1 var(--display);color:var(--brass);letter-spacing:.01em}
+h1 span{color:var(--rose)}
+.lead{color:var(--dim);margin-top:10px;font-size:1.05rem}
+.need{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:16px;margin-top:20px}
+.need h2,.step h2{font:400 1.05rem var(--display);color:var(--bone);letter-spacing:.02em}
+ul.chk{list-style:none;margin-top:8px}
+ul.chk li{padding:6px 0 6px 30px;position:relative;border-bottom:1px dashed rgba(255,255,255,.07)}
+ul.chk li:last-child{border-bottom:0}
+ul.chk li::before{content:"✓";position:absolute;left:4px;color:var(--ok);font-weight:800}
+.step{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:16px;margin-top:14px;position:relative}
+.step .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--rose);color:var(--ink);font:400 1rem var(--display);margin-right:8px;vertical-align:middle}
+.step h2{display:inline;vertical-align:middle}
+.step p,.step ol,.step ul{margin-top:10px}
+.step ol{padding-left:22px}
+.step li{margin:6px 0}
+b{color:var(--brass)}
+code,.key{font:500 .9rem var(--mono);background:rgba(0,0,0,.4);border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--bone);white-space:nowrap}
+.box{display:grid;gap:8px;margin-top:10px}
+.box div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(0,0,0,.25)}
+.box div .key{display:inline-block;margin-bottom:4px}
+.deploy{display:block;text-align:center;margin-top:14px;padding:16px;border-radius:999px;background:linear-gradient(135deg,var(--rose),var(--brass));color:var(--ink);font:400 1.1rem var(--display);text-decoration:none;letter-spacing:.03em}
+.tip{margin-top:10px;font-size:.95rem;color:var(--dim);border-left:3px solid var(--brass);padding-left:10px}
+a{color:var(--brass)}
+details{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:12px 14px;margin-top:10px}
+summary{cursor:pointer;font-weight:800;color:var(--bone)}
+details p{margin-top:8px;color:var(--dim)}
+h3.faq{font:400 1.1rem var(--display);color:var(--brass);margin-top:30px}
+.foot{margin-top:34px;text-align:center;color:var(--dim);font-size:.9rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Set up your <span>Merch Machine</span></h1>
+  <p class="lead">About 15 minutes, all from your phone. You do this once. After that you upload a design, tap one button, and your merch is in your store with a pay link.</p>
+
+  <section class="need">
+    <h2>Have these ready</h2>
+    <ul class="chk">
+      <li>Your <b>license code</b> from your purchase email. It looks like <code>MM-XXXX-XXXX-XXXX-XXXX</code>.</li>
+      <li>A free <a href="https://github.com/signup" target="_blank" rel="noopener">GitHub account</a>. Your copy of the app lives there.</li>
+      <li>A free <a href="https://vercel.com/signup" target="_blank" rel="noopener">Vercel account</a>. Sign up with your GitHub account, it's one tap.</li>
+      <li>A free <a href="https://printify.com" target="_blank" rel="noopener">Printify account</a> with a Pop-Up Store (Printify → Sales channels → Pop-Up Store).</li>
+    </ul>
+  </section>
+
+  <section class="step">
+    <span class="n">1</span><h2>Get your Printify token</h2>
+    <ol>
+      <li>In Printify, open <b>My Profile → Connections</b>.</li>
+      <li>Tap <b>Generate</b>. Name it <code>Merch Machine</code>.</li>
+      <li>Pick <b>All scopes (full access)</b>, then <b>Generate token</b>.</li>
+      <li>Copy the token right away and keep it in your notes. Printify only shows it once.</li>
+    </ol>
+    <p class="tip">Printify tokens last one year. When yours runs out, make a new one and swap it in (see "Change a setting" below).</p>
+  </section>
+
+  <section class="step">
+    <span class="n">2</span><h2>Make up your admin key</h2>
+    <p>This is the password that opens your Merch Machine. Make one up, 8 characters or more, and save it in your notes. Anyone with it can make products in your store, so don't share it.</p>
+  </section>
+
+  <section class="step">
+    <span class="n">3</span><h2>Tap Deploy</h2>
+    <p>This makes your own private copy on your Vercel account.</p>
+    <a class="deploy" id="deploy" href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftheveilbyanna%2Fmerch-machine&amp;project-name=merch-machine&amp;repository-name=merch-machine&amp;env=ADMIN_KEY%2CPRINTIFY_TOKEN%2CLICENSE_CODE%2CBRAND_NAME&amp;envDescription=Your%20admin%20key%20%28make%20up%20a%20password%2C%208%2B%20characters%29%2C%20your%20Printify%20token%2C%20the%20license%20code%20from%20your%20purchase%20email%2C%20and%20your%20brand%20name.&amp;envLink=https%3A%2F%2Foutlaw-c.vercel.app%2Fmerch-machine-setup.html&amp;stores=%5B%7B%22type%22%3A%22blob%22%2C%22access%22%3A%22public%22%7D%5D" target="_blank" rel="noopener">▲ Deploy my Merch Machine</a>
+    <ol>
+      <li>Sign in to Vercel with GitHub if it asks.</li>
+      <li>Leave the repository name as it is and tap <b>Create</b>.</li>
+      <li>When it asks to add <b>Blob storage</b>, tap <b>Connect</b> (or Create). That's where big design files wait while Printify grabs them. It's free.</li>
+      <li>Fill in the four boxes:
+        <div class="box">
+          <div><span class="key">ADMIN_KEY</span><br>The password you made up in step 2.</div>
+          <div><span class="key">PRINTIFY_TOKEN</span><br>The token from step 1.</div>
+          <div><span class="key">LICENSE_CODE</span><br>The code from your purchase email.</div>
+          <div><span class="key">BRAND_NAME</span><br>Your shop or brand name. It goes into every listing, like "Designed by Dog Mom Club".</div>
+        </div>
+      </li>
+      <li>Tap <b>Deploy</b> and wait about a minute for the confetti.</li>
+    </ol>
+  </section>
+
+  <section class="step">
+    <span class="n">4</span><h2>Open it and save it to your phone</h2>
+    <ol>
+      <li>Tap <b>Continue to Dashboard</b>, then tap your site's picture or link (it ends in <code>.vercel.app</code>).</li>
+      <li>Type your admin key and tap <b>Unlock</b>.</li>
+      <li>Paste your Pop-Up Store link in step 1 of the app, like <code>yourstore.printify.me</code>.</li>
+      <li>Add it to your home screen: browser menu → <b>Add to Home screen</b>.</li>
+    </ol>
+  </section>
+
+  <section class="step">
+    <span class="n">5</span><h2>Make your first drop</h2>
+    <ol>
+      <li>Pick your products: T-shirt, hoodie, crewneck, black mug, sticker, tote.</li>
+      <li>Upload your designs. PNG with a see-through background works best.</li>
+      <li>Tap <b>Make my merch</b>. It sizes your design for every product, writes the title, description and tags, prices every size for profit and publishes it.</li>
+      <li>Tap <b>Copy pay link</b> and post it anywhere. That's where people buy.</li>
+    </ol>
+    <p class="tip">Printify only charges you when a customer orders, and your price is set above Printify's cost on every size. Check prices in Printify any time and change them if you like.</p>
+  </section>
+
+  <h3 class="faq">Questions</h3>
+
+  <details>
+    <summary>It says "This copy isn't activated"</summary>
+    <p>Your license code is missing or has a typo. In Vercel open your project → Settings → Environment Variables, fix LICENSE_CODE, then go to Deployments, tap the three dots on the newest one and pick Redeploy.</p>
+  </details>
+  <details>
+    <summary>Change a setting (new token, new admin key, new brand name)</summary>
+    <p>Vercel → your project → Settings → Environment Variables. Edit the one you want, save, then Deployments → three dots on the newest → Redeploy. Changes only kick in after a redeploy.</p>
+  </details>
+  <details>
+    <summary>Who writes my listings? Does that cost anything?</summary>
+    <p>An AI writes them using Vercel AI Gateway on your own Vercel account, which comes with a free monthly credit. A listing costs a tiny fraction of a cent, so the free credit covers a lot of designs. Vercel may ask you to add a card to verify your account before the free credit turns on. If the AI isn't available, Merch Machine still writes a simple listing so nothing stops.</p>
+  </details>
+  <details>
+    <summary>Make the AI sound like my brand</summary>
+    <p>Add a setting called BRAND_VIBE with a few words about your style, like "funny dog mom gifts" or "dark punk horror". Add BRAND_TAGS with up to 6 search tags (separated by commas) to put on every product. Redeploy after.</p>
+  </details>
+  <details>
+    <summary>Is Vercel really free?</summary>
+    <p>Vercel's free Hobby plan runs Merch Machine. Vercel says the Hobby plan is for personal, non-commercial projects, so once your merch is a real business their terms ask you to move to the Pro plan. Read Vercel's plan page and decide what fits you.</p>
+  </details>
+  <details>
+    <summary>I lost my admin key</summary>
+    <p>Make a new one: Vercel → your project → Settings → Environment Variables → ADMIN_KEY, then Redeploy.</p>
+  </details>
+  <details>
+    <summary>A design looks blurry on a hoodie or tote</summary>
+    <p>Merch Machine warns you when a design is too small for a product. Use a bigger file, at least 4500 pixels wide works great for shirts and hoodies.</p>
+  </details>
+  <details>
+    <summary>Can I share my copy or my code?</summary>
+    <p>Your license is for you and your own stores. Please don't share your code or your copy. Want one for a friend? Send them to the shop so they get their own code and setup.</p>
+  </details>
+
+  <p class="foot">Stuck? Reply to your purchase email and I'll help you get it running.<br>Merch Machine · made by Anna</p>
+</main>
+</body>
+</html>
