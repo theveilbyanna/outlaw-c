@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://outlaw-c.vercel.app/sitemap.xml
